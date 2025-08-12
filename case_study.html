@@ -1,0 +1,1289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FinTrust - Digital Banking Platform Case Study</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@300;400;500;600;700;800&family=Poppins:wght@400&family=Roboto:wght@400;500&family=Inter:wght@600&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Libre Franklin', sans-serif;
+            line-height: 1.6;
+            color: #2E2E2E;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+        
+        .container {
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #89F0D3 0%, #52C7A6 50.96%, #5E5E5E 100%);
+            padding: 15px 0;
+            height: 739px;
+            display: flex;
+            align-items: center;
+            width: 100%;
+        }
+        
+        .hero-content {
+            display: flex;
+            align-items: center;
+            gap: 0;
+            width: 100%;
+        }
+        
+        .hero-image {
+            width: 881px;
+            height: 709px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+        
+        .hero-text {
+            display: flex;
+            flex-direction: column;
+            gap: 44px;
+            max-width: 371px;
+            margin-left: -101px;
+        }
+        
+        .hero-title {
+            font-size: 60px;
+            font-weight: 700;
+            color: #FAFAFA;
+            text-align: center;
+            line-height: 1.212;
+        }
+        
+        .hero-subtitle {
+            font-family: 'Poppins', sans-serif;
+            font-size: 20px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.5;
+        }
+        
+        .hero-description {
+            font-family: 'Roboto', sans-serif;
+            font-size: 25px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.172;
+        }
+        
+        .hero-meta {
+            display: flex;
+            gap: 30px;
+        }
+        
+        .meta-group {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        
+        .meta-label {
+            font-family: 'Roboto', sans-serif;
+            font-size: 30px;
+            font-weight: 500;
+            color: #FFFFFF;
+            line-height: 1.172;
+        }
+        
+        .meta-value {
+            font-family: 'Roboto', sans-serif;
+            font-size: 25px;
+            font-weight: 500;
+            color: #FFFFFF;
+            line-height: 1.172;
+        }
+        
+        .role-section {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+        
+        .role-text {
+            font-size: 24px;
+            font-weight: 500;
+            color: #FFFFFF;
+            line-height: 1.212;
+        }
+        
+        /* Main Content Sections */
+        .section {
+            margin: 49px 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 49px;
+            width: 100%;
+        }
+        
+        .section-content {
+            max-width: 942px;
+            text-align: left;
+        }
+        
+        .section-title {
+            font-size: 36px;
+            font-weight: 700;
+            color: #2E2E2E;
+            margin-bottom: 24px;
+            line-height: 1.212;
+            text-align: left;
+        }
+        
+        .section-text {
+            font-size: 32px;
+            font-weight: 500;
+            color: #2E2E2E;
+            line-height: 1.35;
+            text-align: left;
+        }
+        
+        .responsibilities-text {
+            font-size: 32px;
+            font-weight: 500;
+            color: #2E2E2E;
+            line-height: 1.212;
+            white-space: pre-line;
+            text-align: left;
+        }
+        
+        /* Solution Section */
+        .solution-section {
+            text-align: center;
+            margin: 49px 0;
+            width: 100%;
+        }
+        
+        .solution-title {
+            font-size: 40px;
+            font-weight: 700;
+            color: #2E2E2E;
+            margin-bottom: 24px;
+            line-height: 1.212;
+        }
+        
+        .solution-content {
+            display: flex;
+            align-items: center;
+            gap: 47px;
+            justify-content: center;
+        }
+        
+        .solution-text {
+            font-size: 32px;
+            font-weight: 600;
+            color: #2E2E2E;
+            line-height: 1.212;
+            max-width: 325px;
+        }
+        
+        .solution-phones {
+            display: flex;
+            gap: 22px;
+        }
+        
+        .solution-phone {
+            object-fit: cover;
+        }
+        
+        .solution-phone.left {
+            width: 641px;
+            height: 739px;
+        }
+        
+        .solution-phone.right {
+            width: 534px;
+            height: 819px;
+        }
+        
+        /* Approach Section */
+        .approach-section {
+            background-color: #000000;
+            padding: 22px;
+            margin: 0;
+            width: 100%;
+        }
+        
+        .approach-content {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            justify-content: center;
+        }
+        
+        .approach-title {
+            font-size: 60px;
+            font-weight: 800;
+            color: #FFFFFF;
+            text-align: right;
+            line-height: 1.212;
+        }
+        
+        .approach-steps {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+        
+        .step {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+        
+        .step-number {
+            font-size: 64px;
+            font-weight: 800;
+            color: #4B4B4B;
+            line-height: 1.212;
+        }
+        
+        .step-text {
+            font-size: 24px;
+            font-weight: 800;
+            color: #FFFFFF;
+            line-height: 1.212;
+            white-space: pre-line;
+        }
+        
+        .vertical-line {
+            width: 2px;
+            height: 236px;
+            background-color: #FFFFFF;
+        }
+        
+        /* Research Section */
+        .research-section {
+            text-align: center;
+            margin: 50px 0;
+            width: 100%;
+        }
+        
+        .research-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 50px;
+            line-height: 1.212;
+        }
+        
+        .research-text {
+            font-size: 32px;
+            font-weight: 300;
+            color: #2E2E2E;
+            line-height: 1.212;
+            max-width: 1204px;
+            margin: 0 auto;
+            white-space: pre-line;
+        }
+        
+        /* Quantitative Analysis */
+        .quantitative-section {
+            text-align: center;
+            margin: 63px 0;
+            width: 100%;
+        }
+        
+        .quantitative-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 63px;
+            line-height: 1.212;
+        }
+        
+        .quantitative-images {
+            display: flex;
+            gap: 51px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .quantitative-image {
+            width: 537px;
+            height: 359px;
+            border: 1px solid #000000;
+            border-radius: 20px;
+            object-fit: cover;
+        }
+        
+        /* User Persona */
+        .persona-section {
+            text-align: center;
+            margin: 20px 0;
+            width: 100%;
+        }
+        
+        .persona-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 83px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        .persona-image {
+            width: 100%;
+            height: 926px;
+            object-fit: cover;
+        }
+        
+        /* User Story */
+        .story-section {
+            text-align: center;
+            margin: 53px 0;
+            width: 100%;
+        }
+        
+        .story-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 53px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        .story-text {
+            font-size: 32px;
+            font-weight: 300;
+            color: #2E2E2E;
+            line-height: 1.5;
+            letter-spacing: 2%;
+            max-width: 1073px;
+            margin: 0 auto;
+        }
+        
+        /* User Journey */
+        .journey-section {
+            text-align: center;
+            margin: 64px 0;
+            width: 100%;
+        }
+        
+        .journey-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #000000;
+            margin-bottom: 64px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        .journey-image {
+            width: 100%;
+            height: 374px;
+            object-fit: cover;
+        }
+        
+        .journey-placeholder {
+            width: 100%;
+            height: 374px;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e0e0e0 100%);
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px dashed #ccc;
+        }
+        
+        .journey-content {
+            text-align: center;
+            padding: 40px;
+            max-width: 800px;
+        }
+        
+        .journey-content h3 {
+            font-size: 32px;
+            font-weight: 600;
+            color: #2E2E2E;
+            margin-bottom: 20px;
+        }
+        
+        .journey-content p {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 40px;
+            line-height: 1.5;
+        }
+        
+        .journey-steps {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        
+        .step-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            min-width: 120px;
+        }
+        
+        .step-item .step-number {
+            width: 40px;
+            height: 40px;
+            background: #52C7A6;
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 18px;
+        }
+        
+        .step-item .step-text {
+            font-size: 14px;
+            color: #2E2E2E;
+            text-align: center;
+            font-weight: 500;
+        }
+        
+        /* Design Section */
+        .design-section {
+            background-color: #000000;
+            padding: 46px 28px 35px;
+            margin: 0;
+            width: 100%;
+        }
+        
+        .design-content {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            justify-content: center;
+        }
+        
+        .design-title {
+            font-size: 64px;
+            font-weight: 800;
+            color: #FFFFFF;
+            text-align: right;
+            line-height: 1.212;
+        }
+        
+        .design-steps {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+        
+        .design-step-text {
+            font-size: 32px;
+            font-weight: 800;
+            color: #FFFFFF;
+            line-height: 1.212;
+            white-space: pre-line;
+        }
+        
+        /* Wireframe Section */
+        .wireframe-section {
+            text-align: center;
+            margin: 91px 0;
+            width: 100%;
+        }
+        
+        .wireframe-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 91px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        .wireframe-image {
+            width: 1250px;
+            height: 900px;
+            object-fit: cover;
+            max-width: 100%;
+        }
+        
+        /* Prototype Section */
+        .prototype-section {
+            text-align: center;
+            margin: 130px 0;
+            width: 100%;
+        }
+        
+        .prototype-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 67px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        .prototype-image {
+            width: 1250px;
+            height: 900px;
+            object-fit: cover;
+            max-width: 100%;
+        }
+        
+        .prototype-note {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-top: 67px;
+            line-height: 1.5;
+            letter-spacing: 2%;
+        }
+        
+        /* Refining Design */
+        .refining-section {
+            background-color: #000000;
+            padding: 39px 43px;
+            margin: 0;
+            width: 100%;
+        }
+        
+        .refining-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #FFFFFF;
+            margin-bottom: 47px;
+            line-height: 1.212;
+            text-align: center;
+        }
+        
+        .refining-content {
+            display: flex;
+            align-items: center;
+            gap: 47px;
+            justify-content: center;
+        }
+        
+        .refining-left {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 27px;
+        }
+        
+        .refining-brand {
+            font-family: 'Inter', sans-serif;
+            font-size: 64px;
+            font-weight: 600;
+            color: #FFFFFF;
+            line-height: 1.21;
+        }
+        
+        .refining-sector {
+            font-size: 25px;
+            font-weight: 500;
+            color: #808080;
+            line-height: 1.172;
+        }
+        
+        .explore-button {
+            background-color: #FFFFFF;
+            color: #000000;
+            border: none;
+            border-radius: 22px;
+            padding: 12px 24px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 188px;
+            height: 69px;
+            position: relative;
+        }
+        
+        .explore-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            color: #000000;
+            font-size: 18px;
+            font-weight: 600;
+        }
+        
+        .refining-phone {
+            width: 708px;
+            height: 801px;
+            object-fit: cover;
+        }
+        
+        .refining-bills {
+            width: 437px;
+            height: 989px;
+            object-fit: cover;
+        }
+        
+        /* Design System */
+        .design-system-section {
+            text-align: center;
+            margin: 19px 0;
+            width: 100%;
+        }
+        
+        .design-system-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 77px;
+            line-height: 1.212;
+        }
+        
+        .design-system-image {
+            width: 1294px;
+            height: 777px;
+            object-fit: cover;
+            max-width: 100%;
+            margin-bottom: 20px;
+        }
+        
+        .design-system-illustration {
+            width: 1209px;
+            height: 709px;
+            object-fit: cover;
+            max-width: 100%;
+        }
+        
+        /* Testing Section */
+        .testing-section {
+            background-color: #000000;
+            padding: 45px 19px 45px 0;
+            margin: 0;
+            width: 100%;
+        }
+        
+        .testing-content {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 23px;
+        }
+        
+        .testing-title {
+            font-size: 64px;
+            font-weight: 800;
+            color: #FFFFFF;
+            text-align: right;
+            line-height: 1.212;
+        }
+        
+        .testing-steps {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+        
+        .testing-step-text {
+            font-size: 32px;
+            font-weight: 800;
+            color: #FFFFFF;
+            line-height: 1.212;
+            white-space: pre-line;
+        }
+        
+        /* Usability Study */
+        .usability-section {
+            text-align: center;
+            margin: 60px 0;
+            width: 100%;
+        }
+        
+        .usability-title {
+            font-size: 36px;
+            font-weight: 600;
+            color: #2E2E2E;
+            margin-bottom: 85px;
+            line-height: 1.212;
+        }
+        
+        .usability-content {
+            display: flex;
+            gap: 61px;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .usability-summary {
+            background-color: #000000;
+            color: #FFFFFF;
+            padding: 30px;
+            border-radius: 10px;
+            max-width: 735px;
+        }
+        
+        .usability-summary-title {
+            font-size: 36px;
+            font-weight: 600;
+            color: #FFFFFF;
+            margin-bottom: 20px;
+            line-height: 1.212;
+        }
+        
+        .usability-summary-text {
+            font-size: 36px;
+            font-weight: 400;
+            color: #FFFFFF;
+            line-height: 1.212;
+            letter-spacing: 4%;
+            text-align: justify;
+        }
+        
+        /* Takeaways */
+        .takeaways-section {
+            text-align: center;
+            margin: 56px 0;
+            width: 100%;
+        }
+        
+        .takeaways-title {
+            font-size: 36px;
+            font-weight: 500;
+            color: #2E2E2E;
+            margin-bottom: 56px;
+            line-height: 1.212;
+        }
+        
+        .takeaways-content {
+            display: flex;
+            gap: 129px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .takeaway-card {
+            background-color: #D9D9D9;
+            border-radius: 20px;
+            padding: 25px 11px;
+            width: 443px;
+            height: 558px;
+        }
+        
+        .takeaway-card-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 18px;
+            height: 100%;
+        }
+        
+        .takeaway-card-title {
+            font-size: 32px;
+            font-weight: 500;
+            color: #2E2E2E;
+            line-height: 1.212;
+        }
+        
+        .takeaway-card-text {
+            font-size: 25px;
+            font-weight: 500;
+            color: #2E2E2E;
+            line-height: 1.2;
+            text-align: justify;
+            flex: 1;
+        }
+        
+        .takeaway-card-text.small {
+            font-size: 20px;
+            line-height: 1.212;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 1280px) {
+            .container {
+                padding: 0 15px;
+            }
+            
+            .hero-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .hero-image {
+                width: 100%;
+                max-width: 400px;
+                height: auto;
+            }
+            
+            .hero-text {
+                max-width: 100%;
+                text-align: center;
+                margin-left: 0;
+            }
+            
+            .hero-title {
+                font-size: 40px;
+            }
+            
+            .section-content {
+                max-width: 100%;
+            }
+            
+            .wireframe-image,
+            .prototype-image,
+            .design-system-image,
+            .design-system-illustration {
+                width: 100%;
+                height: auto;
+            }
+            
+            .takeaways-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .takeaway-card {
+                width: 100%;
+                max-width: 443px;
+            }
+            
+            .solution-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .solution-phones {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .solution-phone.left,
+            .solution-phone.right {
+                width: 100%;
+                max-width: 400px;
+                height: auto;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 32px;
+            }
+            
+            .hero-subtitle,
+            .hero-description {
+                font-size: 18px;
+            }
+            
+            .section-title {
+                font-size: 28px;
+            }
+            
+            .section-text {
+                font-size: 24px;
+            }
+            
+            .approach-title,
+            .design-title,
+            .testing-title {
+                font-size: 40px;
+            }
+            
+            .step-number {
+                font-size: 48px;
+            }
+            
+            .step-text {
+                font-size: 18px;
+            }
+            
+            .hero-meta {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .refining-content {
+                flex-direction: column;
+                gap: 30px;
+            }
+            
+            .refining-phone,
+            .refining-bills {
+                width: 100%;
+                height: auto;
+            }
+            
+            .quantitative-images {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .quantitative-image {
+                width: 100%;
+                max-width: 537px;
+                height: auto;
+            }
+            
+            .journey-placeholder {
+                height: auto;
+                min-height: 300px;
+            }
+            
+            .journey-steps {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <img src="images/iphone15_pro.png" alt="iPhone 15 Pro" class="hero-image">
+                <div class="hero-text">
+                    <h1 class="hero-title">FinTrust</h1>
+                    <p class="hero-subtitle">Secure Banking, Anytime, Anywhere.</p>
+                    <p class="hero-description">Seamlessly manage and monitor all your accounts from one intuitive platform.</p>
+                    
+                    <div class="hero-meta">
+                        <div class="meta-group">
+                            <span class="meta-label">TIMELINE</span>
+                            <span class="meta-value">July - Aug 2025</span>
+                        </div>
+                        <div class="meta-group">
+                            <span class="meta-label">SECTOR</span>
+                            <span class="meta-value">Financial Services</span>
+                        </div>
+                    </div>
+                    
+                    <div class="role-section">
+                        <span class="meta-label">ROLE</span>
+                        <span class="role-text">UX Research, Userflow, User Personas, wireframe, UI Design, UX Design</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="section">
+        <div class="section-content">
+            <h2 class="section-title">Product</h2>
+            <p class="section-text">A digital banking platform that interfaces users to securely manage bank accounts, perform transactions, and access essential financial services such as mobile recharge, bill payments, credit card management, and fund transfers — all from one intuitive application.</p>
+        </div>
+    </section>
+
+    <!-- Responsibilities Section -->
+    <section class="section">
+        <div class="section-content">
+            <h2 class="section-title">Responsibilities:</h2>
+            <p class="responsibilities-text">Conduct user research
+_____
+Define the problem and provided insights to inform the ideation phase
+_____
+Define personas, user journeys, empathy maps and user flows
+_____
+Visual design of low-fi and high-fi wireframes, prototypes, and user testing</p>
+        </div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="section">
+        <div class="section-content">
+            <h2 class="section-title">Problem</h2>
+            <p class="section-text">Managing finances through traditional banking methods can be time-consuming and inconvenient, requiring users to visit physical branches or navigate multiple platforms for different services. There is a need for a secure, unified digital solution that enables users to access account details, perform transactions, and manage financial activities anytime, anywhere.</p>
+        </div>
+    </section>
+
+    <!-- Goal Section -->
+    <section class="section">
+        <div class="section-content">
+            <h2 class="section-title">Goal:</h2>
+            <p class="section-text">The goal is to create a secure and user-friendly digital banking platform that simplifies the process of managing accounts, performing transactions, and accessing essential financial services. The app aims to prioritize user experience by ensuring security, building trust, providing transparency in transactions, and offering convenient, accessible banking solutions that empower users to take full control of their financial well-being.</p>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution-section">
+        <div class="container">
+            <h2 class="solution-title">Solution</h2>
+            <div class="solution-content">
+                <div class="solution-phones">
+                    <img src="images/iphone16.png" alt="iPhone 16" class="solution-phone right">
+                </div>
+                <div class="solution-text" sstyle="display: flex; justify-content: center;">
+                    A secure digital banking platform accessible across devices for effortless account management and transactions.
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Approach Section 1 -->
+    <section class="approach-section">
+        <div class="container">
+            <div class="approach-content">
+                <h2 class="approach-title">The<br>Approach</h2>
+                <div class="vertical-line"></div>
+                <div class="approach-steps">
+                    <div class="step">
+                        <div class="step-text">01<br>Research</div>
+                        <div class="step-text" style="text-align: left;">Secondary research<br>Survey with 20 people<br>User interview: 8 people<br>User persona</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O2</div>
+                        <div class="step-text">Ideation</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O3</div>
+                        <div class="step-text">Design</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O4</div>
+                        <div class="step-text">Testing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Research Section -->
+    <section class="research-section">
+        <div class="container">
+            <h2 class="research-title">User Research</h2>
+            <p class="research-text">User research focuses on figuring out the user behavior, and motivation through the observation technique task analysis and other feedback methodologies
+
+
+I have followed research methods i.e., quantitative and qualitative analysis. In the quantitative analysis, I interviewed 8 people who are pet lovers to understand the troubles of purchasing a pet creature. In the quantitative analysis, I took an overview of 20 individuals.</p>
+        </div>
+    </section>
+
+    <!-- Quantitative Analysis Section -->
+    <section class="quantitative-section">
+        <div class="container">
+            <h2 class="quantitative-title">Quantitative analysis</h2>
+            <div class="quantitative-images">
+                <img src="images/quantitative_analysis1.png" alt="Quantitative Analysis 1" class="quantitative-image">
+                <img src="images/quantitative_analysis2.png" alt="Quantitative Analysis 2" class="quantitative-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- User Persona Section -->
+    <section class="persona-section">
+        <div class="container">
+            <h2 class="persona-title">User Persona</h2>
+            <img src="images/user_persona.png" alt="User Persona" class="persona-image">
+        </div>
+    </section>
+
+    <!-- Approach Section 2 -->
+    <section class="approach-section">
+        <div class="container">
+            <div class="approach-content">
+                <h2 class="approach-title">The Approach</h2>
+                <div class="vertical-line"></div>
+                <div class="approach-steps">
+                    <div class="step">
+                        <div class="step-number">O1</div>
+                        <div class="step-text">Research</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-text">02<br>Ideation<br><br>User story<br>User journey</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O3</div>
+                        <div class="step-text">Design</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O4</div>
+                        <div class="step-text">Testing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- User Story Section -->
+    <section class="story-section">
+        <div class="container">
+            <h2 class="story-title">User Story</h2>
+            <p class="story-text">As a bank customer, I want to manage my accounts and transactions online so that I can access services securely without visiting a branch.</p>
+        </div>
+    </section>
+
+    <!-- User Journey Section -->
+    <section class="journey-section">
+        <div class="container">
+            <h2 class="journey-title">User journey</h2>
+            <img src="images/user_journey_table.png" alt="user_journey_table">
+        </div>
+    </section>
+
+    <!-- Design Section -->
+    <section class="design-section">
+        <div class="container">
+            <div class="design-content">
+                <h2 class="design-title">The Approach</h2>
+                <div class="vertical-line"></div>
+                <div class="design-steps">
+                    <div class="step">
+                        <div class="step-number">O1</div>
+                        <div class="step-text">Research</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O2</div>
+                        <div class="step-text">Ideation</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-text">03<br>Design<br><br>Wire frame<br>Prototype<br>Design System<br>Final design</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O4</div>
+                        <div class="step-text">Testing</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Digital Wireframe Section -->
+    <section class="wireframe-section">
+        <div class="container">
+            <h2 class="wireframe-title">Digital wire frame</h2>
+            <img src="images/digital_wireframe.png" alt="Digital Wireframe" class="wireframe-image">
+        </div>
+    </section>
+
+    <!-- Low-Fidelity Prototype Section -->
+    <section class="prototype-section">
+        <div class="container">
+            <h2 class="prototype-title">Low-Fidelity Prototype</h2>
+            <img src="images/low_fidelity_prototype.png" 
+     alt="Low-Fidelity Prototype" 
+     class="prototype-image" 
+     style="width:800px; height:auto;">
+            <p class="prototype-note">#Design it been improved during each iteration</p>
+        </div>
+    </section>
+
+    <!-- Refining Design Section -->
+    <section class="refining-section">
+        <div class="container">
+            <h2 class="refining-title">Refining the design</h2>
+            <div class="refining-content">
+                <div class="refining-left">
+                    <h3 class="refining-brand">FINTRUST</h3>
+                    <p class="refining-sector">Financial Services/ Banking</p>
+                    <a href="https://www.figma.com/proto/7s84SCSHZWVHKuhCI25tln/FinTrust?node-id=50-9678&t=AqygSdLueHOpdHEJ-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=50%3A9678&show-proto-sidebar=1" target="_blank" style="text-decoration: none;">
+    <button class="explore-button">
+        <span class="explore-text">Explore</span>
+    </button>
+</a>
+
+                </div>
+                <img src="images/nothing_phone1.png" alt="Nothing Phone 1" class="refining-phone">
+            </div>
+        </div>
+    </section>
+
+    <!-- Design System Section -->
+    <section class="design-system-section">
+        <div class="container">
+            <h2 class="design-system-title">Design system</h2>
+            <img src="images/design_system.png" alt="Design System" class="design-system-image">
+            <img src="images/illustration1.png" alt="Illustration 1" class="design-system-illustration">
+        </div>
+    </section>
+
+    <!-- Testing Section -->
+    <section class="testing-section">
+        <div class="container">
+            <div class="testing-content">
+                <h2 class="testing-title">The Approach</h2>
+                <div class="vertical-line"></div>
+                <div class="testing-steps">
+                    <div class="step">
+                        <div class="step-number">O1</div>
+                        <div class="step-text">Research</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O2</div>
+                        <div class="step-text">Ideation</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-number">O3</div>
+                        <div class="step-text">Design</div>
+                    </div>
+                    <div class="vertical-line"></div>
+                    <div class="step">
+                        <div class="step-text">04<br>Testing<br><br>Usability Testing<br>Learning and<br>Take away</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Usability Study Section -->
+    <section class="usability-section">
+        <div class="container">
+            <h2 class="usability-title">Usability study</h2>
+            <div class="usability-content">
+                <div class="usability-summary">
+                    <h3 class="usability-summary-title">Summary</h3>
+                    <p class="usability-summary-text">In conducting a usability study for a digital banking platform, the focus was on evaluating the user experience (UX) to ensure a secure, seamless, and intuitive interface for managing accounts and performing transactions. The findings revealed that the app's user interface was visually appealing, and the onboarding process was straightforward, reducing user friction. The study highlighted the importance of providing quick access to essential services, such as bill payments and fund transfers, and ensuring robust security measures. Incorporating personalized financial insights and interactive features could further enhance the overall user experience of the platform.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Takeaways Section -->
+    <section class="takeaways-section">
+        <div class="container">
+            <h2 class="takeaways-title">Takeaways</h2>
+            <div class="takeaways-content">
+                <div class="takeaway-card">
+                    <div class="takeaway-card-content" style="padding: 0 20px;" >
+                        <h3 class="takeaway-card-title">Impacts</h3>
+                        <p class="takeaway-card-text">Many people remain cautious about digital banking due to security and trust concerns. Our platform addresses this by offering secure, convenient, and feature-rich services with a user-friendly interface, robust security, and seamless navigation, designed around the issues users face with existing apps.</p>
+                    </div>
+                </div>
+                <div class="takeaway-card">
+                    <div class="takeaway-card-content" style="max-width: 600px; margin: 0 auto; text-align: left; padding: 0 20px; line-height: 1.6; font-family: Arial, sans-serif;">
+    <h3 class="takeaway-card-title" style="margin-bottom: 15px;">What I Learned</h3>
+    <ul style="padding-left: 20px; margin: 0;">
+        <li><strong>Understanding user priorities</strong> – Security, convenience, and quick access to services are top needs.</li>
+        <li><strong>Importance of simplicity</strong> – Clear navigation and minimal steps make banking faster and easier.</li>
+        <li><strong>Accessibility considerations</strong> – Designing for users of all ages and technical abilities ensures inclusivity.</li>
+        <li><strong>Value of user feedback</strong> – Iterative improvements based on real user input enhance trust and usability.</li>
+    </ul>
+</div>
+
+            </div>
+        </div>
+    </section>
+</body>
+</html>
